@@ -1,51 +1,832 @@
+
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090a0d"><meta name="description" content="الموقع الرسمي لسيرفر RICK TOWN - PlayStation Real Life Roleplay">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090a0d">
+<meta name="description" content="الموقع الرسمي لسيرفر RICK TOWN - PlayStation Real Life Roleplay">
 <title>RICK TOWN | الموقع الرسمي</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#08090c;--panel:#111319;--panel2:#171a22;--red:#d92332;--red2:#8d1722;--silver:#c6cbd4;--muted:#9298a5;--line:#292d37;--white:#f4f5f7;--green:#48c987;--gold:#e8bd69}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#3a1018 0,transparent 34%),radial-gradient(ellipse at 0 65%,#191018 0,transparent 30%),var(--bg);color:var(--white);font-family:'IBM Plex Sans Arabic',sans-serif;min-height:100vh}button,a{font:inherit}button{cursor:pointer}.shell{display:flex;min-height:100vh}.side{width:255px;position:fixed;inset:0 0 0 auto;background:#0b0d12ed;border-left:1px solid var(--line);padding:22px 16px;z-index:10;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:12px;padding:4px 7px 22px;border-bottom:1px solid var(--line)}.logo{width:48px;height:48px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(145deg,#ed3443,#5d0e18);border:1px solid #9b2631;box-shadow:0 8px 28px #d9233230;font:700 23px Rajdhani;color:#fff}.brand b{font:700 23px Rajdhani;letter-spacing:1.5px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px}.navtitle{font-size:10px;color:#707785;margin:23px 12px 9px}.nav{display:grid;gap:4px}.nav button{width:100%;border:0;background:transparent;color:#aeb3bf;text-align:right;padding:11px 12px;border-radius:9px;display:flex;align-items:center;gap:11px;font-size:12px;transition:.2s}.nav button:hover,.nav button.active{background:linear-gradient(90deg,#45151c,#201116);color:#fff;border-right:3px solid var(--red)}.nav .ico{width:21px;text-align:center;color:#f16a75;font-size:16px}.sidebottom{margin-top:auto;padding:13px;border:1px solid var(--line);border-radius:11px;color:var(--muted);font-size:10px;line-height:1.8}.sidebottom strong{display:block;color:var(--silver);font:700 14px Rajdhani;letter-spacing:1px}.main{margin-right:255px;width:calc(100% - 255px);padding:25px clamp(16px,3vw,42px) 60px;max-width:1600px}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:26px}.crumb{font-size:11px;color:var(--muted)}.topright{display:flex;gap:8px;align-items:center}.chip{border:1px solid var(--line);background:#11141b;border-radius:30px;padding:7px 11px;font-size:10px;color:var(--silver)}.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-left:6px;box-shadow:0 0 10px #48c98788}.page{display:none;animation:fade .25s ease}.page.active{display:block}@keyframes fade{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}h1{font-size:clamp(25px,4vw,35px);margin:0 0 7px;line-height:1.35}h1 span,.red{color:var(--red)}.sub{color:var(--muted);font-size:12px;margin:0 0 22px;line-height:1.9}.hero{position:relative;overflow:hidden;border:1px solid #52232b;border-radius:18px;padding:clamp(22px,4vw,38px);background:linear-gradient(110deg,#2a1017 0,#15151d 58%,#10131b 100%);margin-bottom:18px;min-height:230px;display:flex;align-items:center}.hero:after{content:'RICK';position:absolute;left:2%;top:0;font:700 clamp(90px,16vw,180px) Rajdhani;color:#fff;opacity:.035;letter-spacing:8px;pointer-events:none}.hero-content{position:relative;z-index:1;max-width:700px}.eyebrow{display:inline-flex;align-items:center;gap:7px;background:#661923;color:#ffabb2;padding:6px 10px;border-radius:5px;font-size:10px;margin-bottom:13px;letter-spacing:.5px}.hero h2{font-size:clamp(24px,4vw,38px);line-height:1.45;margin:0 0 8px}.hero p{font-size:12px;color:#c1c4cc;line-height:2;margin:0 0 19px;max-width:580px}.actions{display:flex;flex-wrap:wrap;gap:9px}.btn{border:1px solid #70232d;background:#35141a;color:#ffe5e7;border-radius:8px;padding:10px 16px;font-size:11px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:.2s}.btn:hover{transform:translateY(-2px);border-color:var(--red)}.btn.primary{background:linear-gradient(110deg,#e02a3a,#991522);border:0;color:white;font-weight:700}.btn.ghost{background:#11141bcc;border-color:#414651;color:var(--silver)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:18px 0 24px}.stat,.card,.founder,.rule,.newsitem,.info{background:linear-gradient(145deg,#151821,#101218);border:1px solid var(--line);border-radius:13px}.stat{padding:15px}.stat small{color:var(--muted);font-size:10px}.stat strong{display:block;font:700 30px Rajdhani;color:var(--silver);margin:6px 0 1px}.stat em{font-style:normal;color:#7f8794;font-size:9px}.head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:25px 0 12px}.head h3{font-size:16px;margin:0}.head small{font-size:10px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{padding:17px;transition:.2s}.card:hover,.founder:hover{border-color:#79303a;transform:translateY(-2px)}.symbol{width:39px;height:39px;border-radius:10px;background:#3c151d;color:#ff818b;display:grid;place-items:center;font-size:18px;margin-bottom:11px}.card h4{margin:0 0 6px;font-size:13px}.card p{margin:0;color:var(--muted);font-size:11px;line-height:1.9}.founders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.founder{padding:15px;display:flex;align-items:center;gap:12px;min-width:0;transition:.2s}.avatar{width:55px;height:55px;border-radius:50%;object-fit:cover;background:#252833;border:2px solid #5b252e;flex:none}.fmeta{min-width:0;flex:1}.fmeta b{font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fmeta small{display:block;color:var(--muted);font-size:10px;margin-top:3px;direction:ltr;text-align:right}.presence{font-size:9px;display:inline-flex;align-items:center;gap:5px;margin-top:7px;color:var(--muted)}.presence i{width:7px;height:7px;border-radius:50%;background:#777;display:inline-block}.presence.online i{background:#43c982}.presence.idle i{background:#e8bd69}.presence.dnd i{background:#e35c67}.api-foot{font-size:10px;color:var(--muted);margin-top:10px}.table{overflow:auto;border:1px solid var(--line);border-radius:12px;background:#111319}table{width:100%;border-collapse:collapse;min-width:500px}th,td{text-align:right;padding:13px 15px;border-bottom:1px solid #252934;font-size:11px}th{background:#191c25;color:#aeb4c0}td{color:#d9dce2}.rule{padding:15px;margin-bottom:9px}.rule b{font-size:12px}.rule p{font-size:11px;color:var(--muted);line-height:1.9;margin:6px 0 0}.newsitem{padding:15px;margin-bottom:10px}.newsitem small{color:var(--red);font-size:10px}.newsitem h4{margin:5px 0;font-size:13px}.newsitem p{margin:0;color:var(--muted);font-size:11px;line-height:1.8}.info{padding:18px;margin-bottom:12px}.info h3{font-size:14px;margin:0 0 8px}.info p{font-size:11px;color:var(--muted);line-height:2;margin:0}.joinbox{border:1px solid #57252e;background:linear-gradient(120deg,#291016,#12141b);border-radius:16px;padding:24px}.joinbox h2{margin:0 0 8px}.joinbox p{font-size:12px;color:var(--muted);line-height:2}.footer{border-top:1px solid var(--line);margin-top:40px;padding-top:17px;display:flex;justify-content:space-between;gap:12px;color:#707785;font-size:10px}.mobilebar{display:none}.toast{position:fixed;bottom:20px;left:20px;background:#171a22;border:1px solid #484e5a;color:#fff;padding:11px 15px;border-radius:9px;font-size:11px;opacity:0;transform:translateY(10px);transition:.2s;z-index:30}.toast.show{opacity:1;transform:none}
-@media(max-width:1000px){.side{width:220px}.main{margin-right:220px;width:calc(100% - 220px)}.founders{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:680px){.shell{display:block}.side{position:sticky;inset:0 0 auto;width:100%;height:auto;padding:10px 12px;border-left:0;border-bottom:1px solid var(--line)}.brand{padding:0 3px 9px;border:0}.logo{width:38px;height:38px;font-size:19px}.brand b{font-size:19px}.brand small{font-size:8px}.navtitle,.sidebottom{display:none}.nav{display:flex;overflow-x:auto;padding-top:7px;gap:4px;scrollbar-width:none}.nav button{white-space:nowrap;width:auto;flex:none;padding:8px 10px;font-size:10px}.nav .ico{font-size:13px;width:auto}.main{margin:0;width:100%;padding:17px 13px 45px}.top{margin-bottom:19px}.topright .chip:first-child{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.stat{padding:12px}.stat strong{font-size:25px}.cards,.founders{grid-template-columns:1fr}.hero{min-height:0;padding:21px}.hero:after{font-size:90px}.footer{display:block;line-height:2.2}}
-</style></head>
-<body><div class="shell">
-<aside class="side"><div class="brand"><div class="logo">RT</div><div><b>RICK TOWN</b><small>REAL LIFE ROLEPLAY</small></div></div><div class="navtitle">القائمة الرئيسية</div><nav class="nav" id="nav">
-<button class="active" data-page="home"><span class="ico">⌂</span>الرئيسية</button><button data-page="about"><span class="ico">◈</span>من نحن</button><button data-page="founders"><span class="ico">♛</span>المؤسسون</button><button data-page="rp"><span class="ico">▣</span>تعريف RP</button><button data-page="systems"><span class="ico">⚙</span>الأنظمة</button><button data-page="rules"><span class="ico">≡</span>القوانين</button><button data-page="join"><span class="ico">↗</span>الانضمام</button><button data-page="news"><span class="ico">▤</span>الأخبار</button><button data-page="contact"><span class="ico">✉</span>التواصل</button></nav><div class="sidebottom"><strong>RICK TOWN • OFFICIAL</strong>منصة المجتمع الرسمية<br>PlayStation Real Life RP</div></aside>
-<main class="main"><div class="top"><div class="crumb">RICK TOWN <span class="red">/</span> <span id="crumb">الرئيسية</span></div><div class="topright"><span class="chip"><i class="live-dot"></i>الموقع الرسمي</span><span class="chip">PLAYSTATION • RP</span></div></div>
-<section class="page active" id="page-home"><div class="hero"><div class="hero-content"><span class="eyebrow">✦ مجتمع ريك تاون الرسمي</span><h2>اصنع قصتك.. واكتب <span class="red">اسمك</span></h2><p>مرحباً بك في RICK TOWN، عالم الحياة الواقعية على PlayStation. عِش التجربة، كوّن علاقاتك، واصنع لنفسك مكاناً في مدينة لا تتوقف.</p><div class="actions"><a class="btn primary" href="https://discord.gg/hMAhBnSby7" target="_blank" rel="noopener">انضم إلى Discord ↗</a><button class="btn ghost" onclick="go('about')">اكتشف ريك تاون</button></div></div></div>
-<div class="stats"><div class="stat"><small>أعضاء مجتمع Discord</small><strong id="memberCount">—</strong><em id="memberHint">بانتظار بيانات البوت</em></div><div class="stat"><small>المتصلون حالياً</small><strong id="onlineCount">—</strong><em>تحديث تلقائي</em></div><div class="stat"><small>المؤسسون</small><strong>06</strong><em>فريق تأسيس ريك تاون</em></div><div class="stat"><small>المنصة</small><strong>PS</strong><em>PlayStation Real Life</em></div></div>
-<div class="head"><h3>عن عالم ريك تاون</h3><small>RICK TOWN EXPERIENCE</small></div><div class="cards"><article class="card"><div class="symbol">♜</div><h4>حياة واقعية</h4><p>تجربة محاكاة للحياة اليومية، الوظائف، العلاقات، والقرارات داخل المدينة.</p></article><article class="card"><div class="symbol">⚖</div><h4>أنظمة منظمة</h4><p>قوانين وأنظمة واضحة تساعد على صناعة تجربة عادلة ومنظمة للجميع.</p></article><article class="card"><div class="symbol">✦</div><h4>مجتمع واحد</h4><p>اجتمع مع اللاعبين وشارك في فعاليات وتجارب تصنع ذكريات داخل ريك تاون.</p></article></div>
-<div class="head"><h3>المؤسسون</h3><button class="btn ghost" onclick="go('founders')">عرض الجميع ←</button></div><div class="founders" id="homeFounders"><div class="info">جاري تحميل بيانات المؤسسين من Discord...</div></div></section>
-<section class="page" id="page-about"><h1>من نحن <span>.</span></h1><p class="sub">نبذة عن مجتمع RICK TOWN ورؤيته.</p><div class="hero"><div class="hero-content"><span class="eyebrow">WHO WE ARE</span><h2>أكثر من مجرد سيرفر.. <span class="red">مجتمع</span></h2><p>RICK TOWN مجتمع لعب أدوار للحياة الواقعية على PlayStation، هدفه تقديم تجربة ممتعة ومنظمة تمنح كل لاعب فرصة لصناعة شخصية وقصة خاصة به.</p></div></div><div class="cards"><article class="card"><div class="symbol">◎</div><h4>رؤيتنا</h4><p>بناء مجتمع تفاعلي مستمر يقدم تجربة Roleplay ممتعة ومتوازنة.</p></article><article class="card"><div class="symbol">⌖</div><h4>هدفنا</h4><p>توفير بيئة تحترم اللاعبين وتدعم الإبداع والالتزام بالقوانين.</p></article><article class="card"><div class="symbol">♛</div><h4>فريقنا</h4><p>فريق تأسيس وإدارة يعمل على تطوير المجتمع وتنظيم تجربة اللعب.</p></article></div></section>
-<section class="page" id="page-founders"><h1>المؤسسون <span>.</span></h1><p class="sub">فريق تأسيس RICK TOWN — الأسماء والصور وحالة Discord تُجلب مباشرة من البوت.</p><div class="head"><h3>فريق التأسيس</h3><small id="founderUpdated">جاري الاتصال...</small></div><div class="founders" id="allFounders"><div class="info">جاري تحميل بيانات المؤسسين...</div></div><p class="api-foot" id="apiState">مصدر البيانات: Discord Bot API • تحديث كل 30 ثانية</p></section>
-<section class="page" id="page-rp"><h1>تعريف RP <span>.</span></h1><p class="sub">ما هي تجربة لعب الأدوار في ريك تاون؟</p><div class="info"><h3>ما المقصود بـ Roleplay؟</h3><p>Roleplay أو لعب الأدوار هو أن تنشئ شخصية داخل المدينة وتعيش حياتها وكأنها شخص حقيقي؛ تختار عملها، تبني علاقاتها، وتتخذ قراراتها مع الالتزام بشخصية اللاعب وسياق الأحداث.</p></div><div class="cards"><article class="card"><div class="symbol">♙</div><h4>اصنع شخصيتك</h4><p>اختر اسماً وخلفية وقصة مناسبة لشخصيتك داخل المدينة.</p></article><article class="card"><div class="symbol">▤</div><h4>تفاعل مع الآخرين</h4><p>تواصل مع بقية اللاعبين وابنِ أحداثاً وقصصاً مشتركة.</p></article><article class="card"><div class="symbol">⚖</div><h4>احترم التجربة</h4><p>التزم بالقوانين وافصل بين حياتك الواقعية وشخصيتك داخل اللعبة.</p></article></div></section>
-<section class="page" id="page-systems"><h1>أنظمة السيرفر <span>.</span></h1><p class="sub">أبرز الأنظمة والتجارب المتاحة داخل المدينة.</p><div class="cards"><article class="card"><div class="symbol">♜</div><h4>الوظائف</h4><p>فرص عمل متنوعة تساعدك على بناء مسارك داخل المدينة.</p></article><article class="card"><div class="symbol">🚓</div><h4>القطاعات الأمنية</h4><p>منظومة أمنية لتنظيم المدينة وتطبيق الأنظمة وفق سيناريوهات اللعب.</p></article><article class="card"><div class="symbol">♟</div><h4>العصابات</h4><p>تنظيمات داخل اللعبة تخضع لشروط واعتمادات وقوانين محددة.</p></article><article class="card"><div class="symbol">▣</div><h4>الاقتصاد</h4><p>أنظمة مالية وتجارية تدعم التفاعل والتقدم داخل المدينة.</p></article><article class="card"><div class="symbol">⌂</div><h4>الممتلكات</h4><p>ممتلكات ومركبات ومقتنيات ضمن أنظمة السيرفر.</p></article><article class="card"><div class="symbol">✦</div><h4>الفعاليات</h4><p>أنشطة وفعاليات مجتمعية تضيف تجارب متجددة للاعبين.</p></article></div></section>
-<section class="page" id="page-rules"><h1>القوانين <span>.</span></h1><p class="sub">القواعد العامة للحفاظ على تجربة لعب عادلة ومحترمة. تُعتمد النسخة النهائية من قوانين Discord.</p><div class="rule"><b>01 — احترام الجميع</b><p>يمنع الإساءة أو الاستفزاز أو المضايقة، سواء داخل اللعبة أو في قنوات المجتمع.</p></div><div class="rule"><b>02 — الالتزام بتقمص الشخصية</b><p>التزم بسياق شخصيتك ولا تخلط بين المعلومات الواقعية وأحداث اللعب.</p></div><div class="rule"><b>03 — منع التخريب والاستغلال</b><p>يمنع استغلال الثغرات أو تعطيل تجربة الآخرين أو استخدام أساليب غير عادلة.</p></div><div class="rule"><b>04 — احترام قرارات الإدارة</b><p>اتبع توجيهات طاقم الإدارة، واستخدم القنوات المخصصة للاعتراض أو تقديم الشكاوى.</p></div><div class="rule"><b>05 — راجع القوانين المعتمدة</b><p>القوانين التفصيلية والمحدثة موجودة في Discord، وهي المرجع النهائي عند الاختلاف.</p></div><a class="btn primary" href="https://discord.gg/hMAhBnSby7" target="_blank" rel="noopener">قراءة القوانين في Discord ↗</a></section>
-<section class="page" id="page-join"><h1>طريقة الانضمام <span>.</span></h1><p class="sub">ابدأ رحلتك في RICK TOWN بخطوات بسيطة.</p><div class="joinbox"><span class="eyebrow">JOIN THE CITY</span><h2>مكانك بانتظارك في <span class="red">ريك تاون</span></h2><p>الانضمام يتم عن طريق سيرفر Discord الرسمي. ادخل السيرفر، اقرأ التعليمات والقوانين، واتبع خطوات التقديم المعتمدة من الإدارة.</p><div class="actions"><a class="btn primary" href="https://discord.gg/hMAhBnSby7" target="_blank" rel="noopener">دخول سيرفر Discord ↗</a></div></div><div class="head"><h3>خطوات الانضمام</h3></div><div class="cards"><article class="card"><div class="symbol">١</div><h4>ادخل Discord</h4><p>انضم إلى مجتمع RICK TOWN الرسمي.</p></article><article class="card"><div class="symbol">٢</div><h4>اقرأ التعليمات</h4><p>اطلع على القوانين وطريقة التقديم.</p></article><article class="card"><div class="symbol">٣</div><h4>ابدأ رحلتك</h4><p>أكمل إجراءات الانضمام واستعد لدخول المدينة.</p></article></div></section>
-<section class="page" id="page-news"><h1>الأخبار والإعلانات <span>.</span></h1><p class="sub">آخر المستجدات والإعلانات الرسمية للمجتمع.</p><div class="newsitem"><small>إعلان رسمي</small><h4>تابع إعلانات RICK TOWN</h4><p>يتم نشر التحديثات والمواعيد والإعلانات الجديدة عبر سيرفر Discord الرسمي.</p></div><div class="newsitem"><small>تحديث الموقع</small><h4>تم تفعيل عرض المؤسسين</h4><p>بيانات المؤسسين وحالات Discord مرتبطة بالبوت وتتحدث تلقائياً كل 30 ثانية.</p></div><a class="btn ghost" href="https://discord.gg/hMAhBnSby7" target="_blank" rel="noopener">متابعة الإعلانات ↗</a></section>
-<section class="page" id="page-contact"><h1>التواصل <span>.</span></h1><p class="sub">قنوات التواصل الرسمية مع مجتمع ريك تاون.</p><div class="joinbox"><span class="eyebrow">GET IN TOUCH</span><h2>تواصل معنا عبر <span class="red">Discord</span></h2><p>للاستفسارات أو المساعدة أو متابعة أخبار السيرفر، استخدم سيرفر Discord الرسمي. اختر القناة المناسبة لطلبك واتبع تعليمات الإدارة.</p><a class="btn primary" href="https://discord.gg/hMAhBnSby7" target="_blank" rel="noopener">فتح Discord ↗</a></div><div class="head"><h3>معلومات المجتمع</h3></div><div class="info"><h3>RICK TOWN</h3><p>PlayStation Real Life Roleplay<br>منصة المجتمع الرسمية: Discord<br>رابط الدعوة: discord.gg/hMAhBnSby7</p></div></section>
-<div class="footer"><span>© RICK TOWN — جميع الحقوق محفوظة</span><span>BUILT FOR THE CITY • <b style="color:var(--silver)">RT</b></span></div>
-</main></div><div class="toast" id="toast"></div>
+:root{
+--bg:#08090c;--panel:#111319;--panel2:#171a22;
+--red:#d92332;--red2:#8d1722;--silver:#c6cbd4;
+--muted:#9298a5;--line:#292d37;--white:#f4f5f7;
+--green:#48c987;--gold:#e8bd69
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+background:
+radial-gradient(ellipse at 80% -10%,#3a1018 0,transparent 34%),
+radial-gradient(ellipse at 0 65%,#191018 0,transparent 30%),
+var(--bg);
+color:var(--white);
+font-family:'IBM Plex Sans Arabic',sans-serif;
+min-height:100vh
+}
+button,a{font:inherit}
+button{cursor:pointer}
+.shell{display:flex;min-height:100vh}
+.side{
+width:255px;position:fixed;inset:0 0 0 auto;
+background:#0b0d12ed;border-left:1px solid var(--line);
+padding:22px 16px;z-index:10;
+display:flex;flex-direction:column
+}
+.brand{
+display:flex;align-items:center;gap:12px;
+padding:4px 7px 22px;border-bottom:1px solid var(--line)
+}
+.logo{
+width:48px;height:48px;display:grid;place-items:center;
+border-radius:13px;background:linear-gradient(145deg,#ed3443,#5d0e18);
+border:1px solid #9b2631;box-shadow:0 8px 28px #d9233230;
+font:700 23px Rajdhani;color:#fff
+}
+.brand b{font:700 23px Rajdhani;letter-spacing:1.5px}
+.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px}
+.navtitle{font-size:10px;color:#707785;margin:23px 12px 9px}
+.nav{display:grid;gap:4px}
+.nav button{
+width:100%;border:0;background:transparent;color:#aeb3bf;
+text-align:right;padding:11px 12px;border-radius:9px;
+display:flex;align-items:center;gap:11px;font-size:12px;transition:.2s
+}
+.nav button:hover,.nav button.active{
+background:linear-gradient(90deg,#45151c,#201116);
+color:#fff;border-right:3px solid var(--red)
+}
+.nav .ico{width:21px;text-align:center;color:#f16a75;font-size:16px}
+.sidebottom{
+margin-top:auto;padding:13px;border:1px solid var(--line);
+border-radius:11px;color:var(--muted);font-size:10px;line-height:1.8
+}
+.sidebottom strong{
+display:block;color:var(--silver);
+font:700 14px Rajdhani;letter-spacing:1px
+}
+.main{
+margin-right:255px;width:calc(100% - 255px);
+padding:25px clamp(16px,3vw,42px) 60px;max-width:1600px
+}
+.top{
+display:flex;align-items:center;justify-content:space-between;
+gap:15px;margin-bottom:26px
+}
+.crumb{font-size:11px;color:var(--muted)}
+.topright{display:flex;gap:8px;align-items:center}
+.chip{
+border:1px solid var(--line);background:#11141b;
+border-radius:30px;padding:7px 11px;font-size:10px;color:var(--silver)
+}
+.live-dot{
+display:inline-block;width:7px;height:7px;border-radius:50%;
+background:var(--green);margin-left:6px;box-shadow:0 0 10px #48c98788
+}
+.page{display:none;animation:fade .25s ease}
+.page.active{display:block}
+@keyframes fade{
+from{opacity:.3;transform:translateY(5px)}
+to{opacity:1;transform:none}
+}
+h1{font-size:clamp(25px,4vw,35px);margin:0 0 7px;line-height:1.35}
+h1 span,.red{color:var(--red)}
+.sub{color:var(--muted);font-size:12px;margin:0 0 22px;line-height:1.9}
+.hero{
+position:relative;overflow:hidden;border:1px solid #52232b;
+border-radius:18px;padding:clamp(22px,4vw,38px);
+background:linear-gradient(110deg,#2a1017 0,#15151d 58%,#10131b 100%);
+margin-bottom:18px;min-height:230px;display:flex;align-items:center
+}
+.hero:after{
+content:'RICK';position:absolute;left:2%;top:0;
+font:700 clamp(90px,16vw,180px) Rajdhani;
+color:#fff;opacity:.035;letter-spacing:8px;pointer-events:none
+}
+.hero-content{position:relative;z-index:1;max-width:700px}
+.eyebrow{
+display:inline-flex;align-items:center;gap:7px;
+background:#661923;color:#ffabb2;padding:6px 10px;
+border-radius:5px;font-size:10px;margin-bottom:13px;letter-spacing:.5px
+}
+.hero h2{font-size:clamp(24px,4vw,38px);line-height:1.45;margin:0 0 8px}
+.hero p{font-size:12px;color:#c1c4cc;line-height:2;margin:0 0 19px;max-width:580px}
+.actions{display:flex;flex-wrap:wrap;gap:9px}
+.btn{
+border:1px solid #70232d;background:#35141a;color:#ffe5e7;
+border-radius:8px;padding:10px 16px;font-size:11px;
+text-decoration:none;display:inline-flex;align-items:center;
+justify-content:center;gap:7px;transition:.2s
+}
+.btn:hover{transform:translateY(-2px);border-color:var(--red)}
+.btn.primary{background:linear-gradient(110deg,#e02a3a,#991522);border:0;color:white;font-weight:700}
+.btn.ghost{background:#11141bcc;border-color:#414651;color:var(--silver)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:18px 0 24px}
+.stat,.card,.founder,.rule,.newsitem,.info{
+background:linear-gradient(145deg,#151821,#101218);
+border:1px solid var(--line);border-radius:13px
+}
+.stat{padding:15px}
+.stat small{color:var(--muted);font-size:10px}
+.stat strong{display:block;font:700 30px Rajdhani;color:var(--silver);margin:6px 0 1px}
+.stat em{font-style:normal;color:#7f8794;font-size:9px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:25px 0 12px}
+.head h3{font-size:16px;margin:0}
+.head small{font-size:10px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card{padding:17px;transition:.2s}
+.card:hover,.founder:hover{border-color:#79303a;transform:translateY(-2px)}
+.symbol{
+width:39px;height:39px;border-radius:10px;
+background:#3c151d;color:#ff818b;display:grid;
+place-items:center;font-size:18px;margin-bottom:11px
+}
+.card h4{margin:0 0 6px;font-size:13px}
+.card p{margin:0;color:var(--muted);font-size:11px;line-height:1.9}
+.founders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.founder{padding:15px;display:flex;align-items:center;gap:12px;min-width:0;transition:.2s}
+.avatar{
+width:55px;height:55px;border-radius:50%;object-fit:cover;
+background:#252833;border:2px solid #5b252e;flex:none
+}
+.fmeta{min-width:0;flex:1}
+.fmeta b{font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fmeta small{display:block;color:var(--muted);font-size:10px;margin-top:3px;direction:ltr;text-align:right}
+.presence{font-size:9px;display:inline-flex;align-items:center;gap:5px;margin-top:7px;color:var(--muted)}
+.presence i{width:7px;height:7px;border-radius:50%;background:#777;display:inline-block}
+.presence.online i{background:#43c982}
+.presence.idle i{background:#e8bd69}
+.presence.dnd i{background:#e35c67}
+.api-foot{font-size:10px;color:var(--muted);margin-top:10px}
+.table{overflow:auto;border:1px solid var(--line);border-radius:12px;background:#111319}
+table{width:100%;border-collapse:collapse;min-width:500px}
+th,td{text-align:right;padding:13px 15px;border-bottom:1px solid #252934;font-size:11px}
+th{background:#191c25;color:#aeb4c0}
+td{color:#d9dce2}
+.rule{padding:15px;margin-bottom:9px}
+.rule b{font-size:12px}
+.rule p{font-size:11px;color:var(--muted);line-height:1.9;margin:6px 0 0}
+.newsitem{padding:15px;margin-bottom:10px}
+.newsitem small{color:var(--red);font-size:10px}
+.newsitem h4{margin:5px 0;font-size:13px}
+.newsitem p{margin:0;color:var(--muted);font-size:11px;line-height:1.8}
+.info{padding:18px;margin-bottom:12px}
+.info h3{font-size:14px;margin:0 0 8px}
+.info p{font-size:11px;color:var(--muted);line-height:2;margin:0}
+.joinbox{
+border:1px solid #57252e;
+background:linear-gradient(120deg,#291016,#12141b);
+border-radius:16px;padding:24px
+}
+.joinbox h2{margin:0 0 8px}
+.joinbox p{font-size:12px;color:var(--muted);line-height:2}
+.footer{
+border-top:1px solid var(--line);margin-top:40px;padding-top:17px;
+display:flex;justify-content:space-between;gap:12px;color:#707785;font-size:10px
+}
+.toast{
+position:fixed;bottom:20px;left:20px;background:#171a22;
+border:1px solid #484e5a;color:#fff;padding:11px 15px;
+border-radius:9px;font-size:11px;opacity:0;
+transform:translateY(10px);transition:.2s;z-index:30
+}
+.toast.show{opacity:1;transform:none}
+@media(max-width:1000px){
+.side{width:220px}
+.main{margin-right:220px;width:calc(100% - 220px)}
+.founders{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+.shell{display:block}
+.side{
+position:sticky;inset:0 0 auto;width:100%;height:auto;
+padding:10px 12px;border-left:0;border-bottom:1px solid var(--line)
+}
+.brand{padding:0 3px 9px;border:0}
+.logo{width:38px;height:38px;font-size:19px}
+.brand b{font-size:19px}
+.brand small{font-size:8px}
+.navtitle,.sidebottom{display:none}
+.nav{display:flex;overflow-x:auto;padding-top:7px;gap:4px;scrollbar-width:none}
+.nav button{white-space:nowrap;width:auto;flex:none;padding:8px 10px;font-size:10px}
+.nav .ico{font-size:13px;width:auto}
+.main{margin:0;width:100%;padding:17px 13px 45px}
+.top{margin-bottom:19px}
+.topright .chip:first-child{display:none}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.stat{padding:12px}
+.stat strong{font-size:25px}
+.cards,.founders{grid-template-columns:1fr}
+.hero{min-height:0;padding:21px}
+.hero:after{font-size:90px}
+.footer{display:block;line-height:2.2}
+}
+</style>
+</head>
+
+<body>
+<div class="shell">
+
+<aside class="side">
+<div class="brand">
+<div class="logo">RT</div>
+<div><b>RICK TOWN</b><small>REAL LIFE ROLEPLAY</small></div>
+</div>
+
+<div class="navtitle">القائمة الرئيسية</div>
+
+<nav class="nav" id="nav">
+<button class="active" data-page="home"><span class="ico">⌂</span>الرئيسية</button>
+<button data-page="about"><span class="ico">◈</span>من نحن</button>
+<button data-page="founders"><span class="ico">♛</span>المؤسسون</button>
+<button data-page="rp"><span class="ico">▣</span>تعريف RP</button>
+<button data-page="systems"><span class="ico">⚙</span>الأنظمة</button>
+<button data-page="rules"><span class="ico">≡</span>القوانين</button>
+<button data-page="join"><span class="ico">↗</span>الانضمام</button>
+<button data-page="news"><span class="ico">▤</span>الأخبار</button>
+<button data-page="contact"><span class="ico">✉</span>التواصل</button>
+</nav>
+
+<div class="sidebottom">
+<strong>RICK TOWN • OFFICIAL</strong>
+منصة المجتمع الرسمية<br>
+PlayStation Real Life RP
+</div>
+</aside>
+
+<main class="main">
+
+<div class="top">
+<div class="crumb">RICK TOWN <span class="red">/</span> <span id="crumb">الرئيسية</span></div>
+<div class="topright">
+<span class="chip"><i class="live-dot"></i>الموقع الرسمي</span>
+<span class="chip">PLAYSTATION • RP</span>
+</div>
+</div>
+
+<!-- الرئيسية -->
+<section class="page active" id="page-home">
+
+<div class="hero">
+<div class="hero-content">
+<span class="eyebrow">✦ مجتمع ريك تاون الرسمي</span>
+<h2>اصنع قصتك.. واكتب <span class="red">اسمك</span></h2>
+<p>
+مرحباً بك في RICK TOWN، عالم الحياة الواقعية على PlayStation.
+عِش التجربة، كوّن علاقاتك، واصنع لنفسك مكاناً في مدينة لا تتوقف.
+</p>
+<div class="actions">
+<a class="btn primary" href="https://discord.gg/hMAhBnSby7" target="_blank" rel="noopener">انضم إلى Discord ↗</a>
+<button class="btn ghost" onclick="go('about')">اكتشف ريك تاون</button>
+</div>
+</div>
+</div>
+
+<div class="stats">
+<div class="stat">
+<small>أعضاء مجتمع Discord</small>
+<strong id="memberCount">—</strong>
+<em id="memberHint">بانتظار بيانات البوت</em>
+</div>
+
+<div class="stat">
+<small>المتصلون حالياً</small>
+<strong id="onlineCount">—</strong>
+<em>تحديث تلقائي</em>
+</div>
+
+<div class="stat">
+<small>المؤسسون</small>
+<strong>06</strong>
+<em>فريق تأسيس ريك تاون</em>
+</div>
+
+<div class="stat">
+<small>المنصة</small>
+<strong>PS</strong>
+<em>PlayStation Real Life</em>
+</div>
+</div>
+
+<div class="head">
+<h3>عن عالم ريك تاون</h3>
+<small>RICK TOWN EXPERIENCE</small>
+</div>
+
+<div class="cards">
+<article class="card">
+<div class="symbol">♜</div>
+<h4>حياة واقعية</h4>
+<p>تجربة محاكاة للحياة اليومية، الوظائف، العلاقات، والقرارات داخل المدينة.</p>
+</article>
+
+<article class="card">
+<div class="symbol">⚖</div>
+<h4>أنظمة منظمة</h4>
+<p>قوانين وأنظمة واضحة تساعد على صناعة تجربة عادلة ومنظمة للجميع.</p>
+</article>
+
+<article class="card">
+<div class="symbol">✦</div>
+<h4>مجتمع واحد</h4>
+<p>اجتمع مع اللاعبين وشارك في فعاليات وتجارب تصنع ذكريات داخل ريك تاون.</p>
+</article>
+</div>
+
+<div class="head">
+<h3>المؤسسون</h3>
+<button class="btn ghost" onclick="go('founders')">عرض الجميع ←</button>
+</div>
+
+<div class="founders" id="homeFounders">
+<div class="info">جاري تحميل بيانات المؤسسين من Discord...</div>
+</div>
+</section>
+
+<!-- من نحن -->
+<section class="page" id="page-about">
+<h1>من نحن <span>.</span></h1>
+<p class="sub">نبذة عن مجتمع RICK TOWN ورؤيته.</p>
+
+<div class="hero">
+<div class="hero-content">
+<span class="eyebrow">WHO WE ARE</span>
+<h2>أكثر من مجرد سيرفر.. <span class="red">مجتمع</span></h2>
+<p>
+RICK TOWN مجتمع لعب أدوار للحياة الواقعية على PlayStation،
+هدفه تقديم تجربة ممتعة ومنظمة تمنح كل لاعب فرصة لصناعة شخصية وقصة خاصة به.
+</p>
+</div>
+</div>
+
+<div class="cards">
+<article class="card">
+<div class="symbol">◎</div>
+<h4>رؤيتنا</h4>
+<p>بناء مجتمع تفاعلي مستمر يقدم تجربة Roleplay ممتعة ومتوازنة.</p>
+</article>
+<article class="card">
+<div class="symbol">⌖</div>
+<h4>هدفنا</h4>
+<p>توفير بيئة تحترم اللاعبين وتدعم الإبداع والالتزام بالقوانين.</p>
+</article>
+<article class="card">
+<div class="symbol">♛</div>
+<h4>فريقنا</h4>
+<p>فريق تأسيس وإدارة يعمل على تطوير المجتمع وتنظيم تجربة اللعب.</p>
+</article>
+</div>
+</section>
+
+<!-- المؤسسون -->
+<section class="page" id="page-founders">
+<h1>المؤسسون <span>.</span></h1>
+<p class="sub">فريق تأسيس RICK TOWN — الأسماء والصور وحالة Discord تُجلب مباشرة من البوت.</p>
+
+<div class="head">
+<h3>فريق التأسيس</h3>
+<small id="founderUpdated">جاري الاتصال...</small>
+</div>
+
+<div class="founders" id="allFounders">
+<div class="info">جاري تحميل بيانات المؤسسين...</div>
+</div>
+
+<p class="api-foot" id="apiState">
+مصدر البيانات: Discord Bot API • تحديث كل 30 ثانية
+</p>
+</section>
+
+<!-- تعريف RP -->
+<section class="page" id="page-rp">
+<h1>تعريف RP <span>.</span></h1>
+<p class="sub">ما هي تجربة لعب الأدوار في ريك تاون؟</p>
+
+<div class="info">
+<h3>ما المقصود بـ Roleplay؟</h3>
+<p>
+Roleplay أو لعب الأدوار هو أن تنشئ شخصية داخل المدينة وتعيش حياتها
+وكأنها شخص حقيقي؛ تختار عملها، تبني علاقاتها، وتتخذ قراراتها
+مع الالتزام بشخصية اللاعب وسياق الأحداث.
+</p>
+</div>
+
+<div class="cards">
+<article class="card">
+<div class="symbol">♙</div>
+<h4>اصنع شخصيتك</h4>
+<p>اختر اسماً وخلفية وقصة مناسبة لشخصيتك داخل المدينة.</p>
+</article>
+<article class="card">
+<div class="symbol">▤</div>
+<h4>تفاعل مع الآخرين</h4>
+<p>تواصل مع بقية اللاعبين وابنِ أحداثاً وقصصاً مشتركة.</p>
+</article>
+<article class="card">
+<div class="symbol">⚖</div>
+<h4>احترم التجربة</h4>
+<p>التزم بالقوانين وافصل بين حياتك الواقعية وشخصيتك داخل اللعبة.</p>
+</article>
+</div>
+</section>
+
+<!-- الأنظمة -->
+<section class="page" id="page-systems">
+<h1>أنظمة السيرفر <span>.</span></h1>
+<p class="sub">أبرز الأنظمة والتجارب المتاحة داخل المدينة.</p>
+
+<div class="cards">
+<article class="card">
+<div class="symbol">♜</div>
+<h4>الوظائف</h4>
+<p>فرص عمل متنوعة تساعدك على بناء مسارك داخل المدينة.</p>
+</article>
+<article class="card">
+<div class="symbol">🚓</div>
+<h4>القطاعات الأمنية</h4>
+<p>منظومة أمنية لتنظيم المدينة وتطبيق الأنظمة وفق سيناريوهات اللعب.</p>
+</article>
+<article class="card">
+<div class="symbol">♟</div>
+<h4>العصابات</h4>
+<p>تنظيمات داخل اللعبة تخضع لشروط واعتمادات وقوانين محددة.</p>
+</article>
+<article class="card">
+<div class="symbol">▣</div>
+<h4>الاقتصاد</h4>
+<p>أنظمة مالية وتجارية تدعم التفاعل والتقدم داخل المدينة.</p>
+</article>
+<article class="card">
+<div class="symbol">⌂</div>
+<h4>الممتلكات</h4>
+<p>ممتلكات ومركبات ومقتنيات ضمن أنظمة السيرفر.</p>
+</article>
+<article class="card">
+<div class="symbol">✦</div>
+<h4>الفعاليات</h4>
+<p>أنشطة وفعاليات مجتمعية تضيف تجارب متجددة للاعبين.</p>
+</article>
+</div>
+</section>
+
+<!-- القوانين -->
+<section class="page" id="page-rules">
+<h1>القوانين <span>.</span></h1>
+<p class="sub">القواعد العامة للحفاظ على تجربة لعب عادلة ومحترمة. تُعتمد النسخة النهائية من قوانين Discord.</p>
+
+<div class="rule">
+<b>01 — احترام الجميع</b>
+<p>يمنع الإساءة أو الاستفزاز أو المضايقة، سواء داخل اللعبة أو في قنوات المجتمع.</p>
+</div>
+<div class="rule">
+<b>02 — الالتزام بتقمص الشخصية</b>
+<p>التزم بسياق شخصيتك ولا تخلط بين المعلومات الواقعية وأحداث اللعب.</p>
+</div>
+<div class="rule">
+<b>03 — منع التخريب والاستغلال</b>
+<p>يمنع استغلال الثغرات أو تعطيل تجربة الآخرين أو استخدام أساليب غير عادلة.</p>
+</div>
+<div class="rule">
+<b>04 — احترام قرارات الإدارة</b>
+<p>اتبع توجيهات طاقم الإدارة، واستخدم القنوات المخصصة للاعتراض أو تقديم الشكاوى.</p>
+</div>
+<div class="rule">
+<b>05 — راجع القوانين المعتمدة</b>
+<p>القوانين التفصيلية والمحدثة موجودة في Discord، وهي المرجع النهائي عند الاختلاف.</p>
+</div>
+
+<a class="btn primary" href="https://discord.gg/hMAhBnSby7" target="_blank" rel="noopener">قراءة القوانين في Discord ↗</a>
+</section>
+
+<!-- الانضمام -->
+<section class="page" id="page-join">
+<h1>طريقة الانضمام <span>.</span></h1>
+<p class="sub">ابدأ رحلتك في RICK TOWN بخطوات بسيطة.</p>
+
+<div class="joinbox">
+<span class="eyebrow">JOIN THE CITY</span>
+<h2>مكانك بانتظارك في <span class="red">ريك تاون</span></h2>
+<p>
+الانضمام يتم عن طريق سيرفر Discord الرسمي.
+ادخل السيرفر، اقرأ التعليمات والقوانين،
+واتبع خطوات التقديم المعتمدة من الإدارة.
+</p>
+<div class="actions">
+<a class="btn primary" href="https://discord.gg/hMAhBnSby7" target="_blank" rel="noopener">دخول سيرفر Discord ↗</a>
+</div>
+</div>
+
+<div class="head"><h3>خطوات الانضمام</h3></div>
+
+<div class="cards">
+<article class="card">
+<div class="symbol">١</div>
+<h4>ادخل Discord</h4>
+<p>انضم إلى مجتمع RICK TOWN الرسمي.</p>
+</article>
+<article class="card">
+<div class="symbol">٢</div>
+<h4>اقرأ التعليمات</h4>
+<p>اطلع على القوانين وطريقة التقديم.</p>
+</article>
+<article class="card">
+<div class="symbol">٣</div>
+<h4>ابدأ رحلتك</h4>
+<p>أكمل إجراءات الانضمام واستعد لدخول المدينة.</p>
+</article>
+</div>
+</section>
+
+<!-- الأخبار -->
+<section class="page" id="page-news">
+<h1>الأخبار والإعلانات <span>.</span></h1>
+<p class="sub">آخر المستجدات والإعلانات الرسمية للمجتمع.</p>
+
+<div class="newsitem">
+<small>إعلان رسمي</small>
+<h4>تابع إعلانات RICK TOWN</h4>
+<p>يتم نشر التحديثات والمواعيد والإعلانات الجديدة عبر سيرفر Discord الرسمي.</p>
+</div>
+
+<div class="newsitem">
+<small>تحديث الموقع</small>
+<h4>تم تفعيل عرض المؤسسين</h4>
+<p>بيانات المؤسسين وحالات Discord مرتبطة بالبوت وتتحدث تلقائياً كل 30 ثانية.</p>
+</div>
+
+<a class="btn ghost" href="https://discord.gg/hMAhBnSby7" target="_blank" rel="noopener">متابعة الإعلانات ↗</a>
+</section>
+
+<!-- التواصل -->
+<section class="page" id="page-contact">
+<h1>التواصل <span>.</span></h1>
+<p class="sub">قنوات التواصل الرسمية مع مجتمع ريك تاون.</p>
+
+<div class="joinbox">
+<span class="eyebrow">GET IN TOUCH</span>
+<h2>تواصل معنا عبر <span class="red">Discord</span></h2>
+<p>
+للاستفسارات أو المساعدة أو متابعة أخبار السيرفر،
+استخدم سيرفر Discord الرسمي. اختر القناة المناسبة لطلبك واتبع تعليمات الإدارة.
+</p>
+<a class="btn primary" href="https://discord.gg/hMAhBnSby7" target="_blank" rel="noopener">فتح Discord ↗</a>
+</div>
+
+<div class="head"><h3>معلومات المجتمع</h3></div>
+<div class="info">
+<h3>RICK TOWN</h3>
+<p>
+PlayStation Real Life Roleplay<br>
+منصة المجتمع الرسمية: Discord<br>
+رابط الدعوة: discord.gg/hMAhBnSby7
+</p>
+</div>
+</section>
+
+<div class="footer">
+<span>© RICK TOWN — جميع الحقوق محفوظة</span>
+<span>BUILT FOR THE CITY • <b style="color:var(--silver)">RT</b></span>
+</div>
+
+</main>
+</div>
+
+<div class="toast" id="toast"></div>
+
 <script>
-const API_BASE='https://qq833lncov.apps.bot-hosting.cloud';
-const FOUNDERS_FALLBACK=[
-{id:'1171857853502472235',name:'𝗔𝗯𝘂 𝗠𝗲𝘀𝗵𝗮𝗮𝗹',username:'.7a8q',avatar:'https://cdn.discordapp.com/avatars/1171857853502472235/228d3c92cd91b58d4c04166fafdad037.png?size=256',status:'idle'},
-{id:'1375199651753492500',name:'w-aily8',username:'8058530943',avatar:'https://cdn.discordapp.com/avatars/1375199651753492500/69577d527b08defed3f957c7162c179c.png?size=256',status:'offline'},
-{id:'1011353855105171467',name:'Ibrahimነ',username:'__.3_',avatar:'https://cdn.discordapp.com/avatars/1011353855105171467/c26ffd168cf9252659ecf14c37daf81a.png?size=256',status:'offline'},
-{id:'538525053596205056',name:'Mohamed',username:'arhabee',avatar:'https://cdn.discordapp.com/avatars/538525053596205056/7814bfa6d0ac6f0306337bfb82088cfa.png?size=256',status:'idle'},
-{id:'1104349493635321857',name:'10',username:'xspuq9719',avatar:'https://cdn.discordapp.com/avatars/1104349493635321857/d55b59189595ee9904febae0bd79b573.png?size=256',status:'offline'},
-{id:'1517677298185273446',name:'MAJ',username:'rc2y',avatar:'https://cdn.discordapp.com/avatars/1517677298185273446/ace54b430d32829319cc48d593e64ccc.png?size=256',status:'offline'}];
-const statusMap={online:['متصل','online'],idle:['خامل','idle'],dnd:['مشغول','dnd'],offline:['غير متصل','offline'],unknown:['غير معروف','offline']};
-function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function founderCard(f){const st=statusMap[f.status]||statusMap.unknown;const avatar=f.avatar||`https://cdn.discordapp.com/embed/avatars/${Number(f.id||0)%6}.png`;return `<article class="founder"><img class="avatar" src="${safe(avatar)}" alt="" loading="lazy" onerror="this.src='https://cdn.discordapp.com/embed/avatars/0.png'"><div class="fmeta"><b>${safe(f.name||f.username||'مؤسس')}</b><small>@${safe(f.username||'discord')}</small><span class="presence ${st[1]}"><i></i>${st[0]}</span></div></article>`;}
-function paintFounders(list){const html=list.map(founderCard).join('');document.getElementById('homeFounders').innerHTML=html;document.getElementById('allFounders').innerHTML=html;document.getElementById('founderUpdated').textContent='آخر تحديث: '+new Date().toLocaleTimeString('ar-SA');}
-async function getJson(path){const r=await fetch(API_BASE+path,{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}
-async function refreshFounders(){try{let data;try{data=await getJson('/api/founders')}catch(_){data=await getJson('/api/public/founders')}const list=Array.isArray(data)?data:(data.founders||data.data||[]);if(!list.length)throw new Error('empty');paintFounders(list);document.getElementById('apiState').textContent='متصل بالبوت • يتم تحديث بيانات المؤسسين كل 30 ثانية';}catch(e){if(!document.getElementById('allFounders').querySelector('.founder'))paintFounders(FOUNDERS_FALLBACK);document.getElementById('apiState').textContent='تعذر تحديث البيانات حالياً — يتم عرض آخر بيانات متاحة.';}}
-async function refreshStats(){try{const d=await getJson('/api/public/stats');if(d.members!=null)document.getElementById('memberCount').textContent=Number(d.members).toLocaleString('en-US');if(d.online!=null)document.getElementById('onlineCount').textContent=Number(d.online).toLocaleString('en-US');document.getElementById('memberHint').textContent='متصل ببيانات Discord';}catch(_){document.getElementById('memberHint').textContent='إحصائيات البوت غير مفعلة';}}
-function go(page){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+page));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===page));const b=document.querySelector(`[data-page="${page}"]`);document.getElementById('crumb').textContent=b?b.textContent.trim():'الرئيسية';window.scrollTo({top:0,behavior:'smooth'});}
-document.getElementById('nav').addEventListener('click',e=>{const b=e.target.closest('button[data-page]');if(b)go(b.dataset.page)});
-paintFounders(FOUNDERS_FALLBACK);refreshFounders();refreshStats();setInterval(refreshFounders,30000);setInterval(refreshStats,60000);
-</script></body></html>
+// ==========================================
+// إعدادات الاتصال بالبوت
+// ==========================================
+
+const API_BASE = 'https://qq833lncov.apps.bot-hosting.cloud';
+
+// بيانات احتياطية للمؤسسين
+const FOUNDERS_FALLBACK = [
+{
+id:'1171857853502472235',
+name:'𝗔𝗯𝘂 𝗠𝗲𝘀𝗵𝗮𝗮𝗹',
+username:'.7a8q',
+avatar:'https://cdn.discordapp.com/avatars/1171857853502472235/228d3c92cd91b58d4c04166fafdad037.png?size=256',
+status:'idle'
+},
+{
+id:'1375199651753492500',
+name:'w-aily8',
+username:'8058530943',
+avatar:'https://cdn.discordapp.com/avatars/1375199651753492500/69577d527b08defed3f957c7162c179c.png?size=256',
+status:'offline'
+},
+{
+id:'1011353855105171467',
+name:'Ibrahimነ',
+username:'__.3_',
+avatar:'https://cdn.discordapp.com/avatars/1011353855105171467/c26ffd168cf9252659ecf14c37daf81a.png?size=256',
+status:'offline'
+},
+{
+id:'538525053596205056',
+name:'Mohamed',
+username:'arhabee',
+avatar:'https://cdn.discordapp.com/avatars/538525053596205056/7814bfa6d0ac6f0306337bfb82088cfa.png?size=256',
+status:'idle'
+},
+{
+id:'1104349493635321857',
+name:'10',
+username:'xspuq9719',
+avatar:'https://cdn.discordapp.com/avatars/1104349493635321857/d55b59189595ee9904febae0bd79b573.png?size=256',
+status:'offline'
+},
+{
+id:'1517677298185273446',
+name:'MAJ',
+username:'rc2y',
+avatar:'https://cdn.discordapp.com/avatars/1517677298185273446/ace54b430d32829319cc48d593e64ccc.png?size=256',
+status:'offline'
+}
+];
+
+const statusMap = {
+online:['متصل','online'],
+idle:['خامل','idle'],
+dnd:['مشغول','dnd'],
+offline:['غير متصل','offline'],
+unknown:['غير معروف','offline']
+};
+
+// حماية النصوص القادمة من API
+function safe(s){
+return String(s ?? '').replace(/[&<>"']/g,c=>({
+'&':'&amp;',
+'<':'&lt;',
+'>':'&gt;',
+'"':'&quot;',
+"'":'&#39;'
+}[c]));
+}
+
+// إنشاء بطاقة المؤسس
+function founderCard(f){
+const st = statusMap[f.status] || statusMap.unknown;
+const avatar = f.avatar ||
+`https://cdn.discordapp.com/embed/avatars/${Number(f.id || 0)%6}.png`;
+
+return `
+<article class="founder">
+<img
+class="avatar"
+src="${safe(avatar)}"
+alt=""
+loading="lazy"
+onerror="this.src='https://cdn.discordapp.com/embed/avatars/0.png'"
+>
+<div class="fmeta">
+<b>${safe(f.name || f.username || 'مؤسس')}</b>
+<small>@${safe(f.username || 'discord')}</small>
+<span class="presence ${st[1]}">
+<i></i>${st[0]}
+</span>
+</div>
+</article>`;
+}
+
+// عرض المؤسسين
+function paintFounders(list){
+const html = list.map(founderCard).join('');
+
+document.getElementById('homeFounders').innerHTML = html;
+document.getElementById('allFounders').innerHTML = html;
+
+document.getElementById('founderUpdated').textContent =
+'آخر تحديث: ' + new Date().toLocaleTimeString('ar-SA');
+}
+
+// الاتصال بالـ API
+async function getJson(path){
+const r = await fetch(API_BASE + path, {
+cache:'no-store'
+});
+
+if(!r.ok) throw new Error('HTTP ' + r.status);
+
+return r.json();
+}
+
+// تحديث المؤسسين
+async function refreshFounders(){
+try{
+let data;
+
+try{
+data = await getJson('/api/founders');
+}catch(_){
+data = await getJson('/api/public/founders');
+}
+
+const list = Array.isArray(data)
+? data
+: (data.founders || data.data || []);
+
+if(!list.length) throw new Error('empty');
+
+paintFounders(list);
+
+document.getElementById('apiState').textContent =
+'متصل بالبوت • يتم تحديث بيانات المؤسسين كل 30 ثانية';
+
+}catch(e){
+
+if(!document.getElementById('allFounders').querySelector('.founder')){
+paintFounders(FOUNDERS_FALLBACK);
+}
+
+document.getElementById('apiState').textContent =
+'تعذر تحديث البيانات حالياً — يتم عرض آخر بيانات متاحة.';
+}
+}
+
+// ==========================================
+// تحديث أعضاء المجتمع والمتصلين
+// ==========================================
+
+async function refreshStats(){
+try{
+const d = await getJson('/api/public/stats');
+
+document.getElementById('memberCount').textContent =
+d.members != null
+? Number(d.members).toLocaleString('en-US')
+: '—';
+
+document.getElementById('onlineCount').textContent =
+d.online != null
+? Number(d.online).toLocaleString('en-US')
+: 'غير متاح';
+
+document.getElementById('memberHint').textContent =
+'متصل ببيانات Discord';
+
+}catch(error){
+
+console.error('Stats API Error:',error);
+
+document.getElementById('memberCount').textContent = '—';
+document.getElementById('onlineCount').textContent = '—';
+
+document.getElementById('memberHint').textContent =
+'تعذر الاتصال بسيرفر Discord';
+}
+}
+
+// ==========================================
+// التنقل بين الصفحات
+// ==========================================
+
+function go(page){
+
+document.querySelectorAll('.page').forEach(x=>{
+x.classList.toggle('active',x.id === 'page-' + page);
+});
+
+document.querySelectorAll('.nav button').forEach(x=>{
+x.classList.toggle('active',x.dataset.page === page);
+});
+
+const b = document.querySelector(`[data-page="${page}"]`);
+
+document.getElementById('crumb').textContent =
+b ? b.textContent.trim() : 'الرئيسية';
+
+window.scrollTo({
+top:0,
+behavior:'smooth'
+});
+}
+
+document.getElementById('nav').addEventListener('click',e=>{
+const b = e.target.closest('button[data-page]');
+if(b) go(b.dataset.page);
+});
+
+// ==========================================
+// تشغيل التحديثات
+// ==========================================
+
+paintFounders(FOUNDERS_FALLBACK);
+
+refreshFounders();
+refreshStats();
+
+setInterval(refreshFounders,30000);
+setInterval(refreshStats,60000);
+
+</script>
+</body>
+</html>
